@@ -1,0 +1,6 @@
+Name: Essien Sophia
+Matric Number: 22CD032138
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Model Persistence Method Used: Joblib
+Live URL of Hosted Application:
+GitHub Repository Link: 
